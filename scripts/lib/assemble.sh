@@ -12,6 +12,8 @@ assemble_app() {
   rm -rf "$APP"
   mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
   cp "$bin" "$APP/Contents/MacOS/MemLens"
+  # Drop debug symbols and local symbols: an unstripped release binary embeds absolute build paths.
+  strip -S -x "$APP/Contents/MacOS/MemLens"
   cp Resources/AppIcon.icns "$APP/Contents/Resources/AppIcon.icns"
 
   cat > "$APP/Contents/Info.plist" <<PLIST
