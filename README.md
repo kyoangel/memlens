@@ -13,9 +13,9 @@ memory, and which app to quit for the biggest win.
 With [Homebrew](https://brew.sh):
 
 ```sh
-brew tap kyoangel/tap
-brew trust kyoangel/tap
-brew install --cask kyoangel/tap/memlens
+brew tap kymistudio/tap
+brew trust kymistudio/tap
+brew install --cask kymistudio/tap/memlens
 ```
 
 Homebrew asks you to trust third-party taps once; `brew trust` does that.
@@ -41,7 +41,7 @@ critical-pressure notifications are turned on.
 ## Support
 
 MemLens is free. If it helps you, you can pay what you want for the same signed build on
-[Gumroad](https://kyoangel4.gumroad.com/l/memlens). It covers the Apple Developer ID
+[Gumroad](https://kymistudio.gumroad.com). It covers the Apple Developer ID
 needed for signing and notarization, and ongoing maintenance.
 
 ## What you see
@@ -142,7 +142,7 @@ gh release create v<version> build/MemLens-<version>.dmg build/MemLens-<version>
 ```
 
 Then update `version` and `sha256` in `Casks/memlens.rb` in
-[kyoangel/homebrew-tap](https://github.com/kyoangel/homebrew-tap) and push.
+[kymistudio/homebrew-tap](https://github.com/kymistudio/homebrew-tap) and push.
 
 ## License
 
